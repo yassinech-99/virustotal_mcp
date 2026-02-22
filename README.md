@@ -1,5 +1,5 @@
-markdown
-# VirusTotal MCP Server
+
+# VirusTotal MCP Server (https://mcp.so/server/virustotal-mcp/yassinech-99)
 
 A [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) server that enables LLMs to interact with the VirusTotal API for malware analysis, URL scanning, and threat intelligence.
 
@@ -72,4 +72,5 @@ Add this to your claude_desktop_config.json:
 | `virustotal_get_domain_report` | Domain-specific threat intel. |
 | `virustotal_get_ip_report` | IP address reputation. |
 | `virustotal_search` | Search VT intelligence. |
+
 | `virustotal_post_comment` | Add community notes to resources. |
